@@ -1,0 +1,86 @@
+{
+  "app_id": "urbanbite-001",
+  "document_version": 1,
+  "sections": {
+    "storefront": {
+      "store_name_part1": { "type": "text", "label": "Store Name Part 1", "value": "URBAN" },
+      "store_name_part2": { "type": "text", "label": "Store Name Part 2", "value": "BITE" },
+      "established": { "type": "text", "label": "Established Text", "value": "EST. 2015" }
+    },
+    "app_settings": {
+      "normal_primary_color": { "type": "color", "label": "Normal Primary Color", "value": "#ff5722" },
+      "normal_secondary_color": { "type": "color", "label": "Normal Secondary Color", "value": "#ffc107" },
+      "normal_background_color": { "type": "color", "label": "Normal Background Color", "value": "#1a1a1a" },
+      "normal_footer_bg": { "type": "color", "label": "Normal Footer Background", "value": "#ff5722" },
+
+      "lunch_primary_color": { "type": "color", "label": "Lunch Primary Color", "value": "#4CAF50" },
+      "lunch_secondary_color": { "type": "color", "label": "Lunch Secondary Color", "value": "#8BC34A" },
+      "lunch_background_color": { "type": "color", "label": "Lunch Background Color", "value": "#162417" },
+      "lunch_footer_bg": { "type": "color", "label": "Lunch Footer Background", "value": "#2E7D32" },
+
+      "late_primary_color": { "type": "color", "label": "Late Primary Color", "value": "#b73e16" },
+      "late_secondary_color": { "type": "color", "label": "Late Secondary Color", "value": "#d4a017" },
+      "late_background_color": { "type": "color", "label": "Late Background Color", "value": "#000000" },
+      "late_footer_bg": { "type": "color", "label": "Late Footer Background", "value": "#111111" },
+      "late_footer_text_color": { "type": "color", "label": "Late Footer Text Color", "value": "#666666" }
+    },
+    "menu_config": {
+      "normal_title": { "type": "text", "label": "Normal Title", "value": "All-Day Menu" },
+      "normal_footer": { "type": "text", "label": "Normal Footer", "value": "Ask about our seasonal milkshakes! • Open till 2AM daily" },
+      "lunch_title": { "type": "text", "label": "Lunch Title", "value": "Lunch Combos (11am - 2pm)" },
+      "lunch_footer": { "type": "text", "label": "Lunch Footer", "value": "Lunch Rush! Fast, Fresh, and Combo-ed for you." },
+      "late_title": { "type": "text", "label": "Late Title", "value": "Late Night Bites (After 9pm)" },
+      "late_footer": { "type": "text", "label": "Late Footer", "value": "Late Night Menu - Serving till 2 AM" }
+    },
+    "menu_items": {
+      "type": "collection",
+      "label": "Menu Items",
+      "item_schema": {
+        "id": { "type": "text", "label": "ID" },
+        "name": { "type": "text", "label": "Item Name" },
+        "desc": { "type": "textarea", "label": "Description" },
+        "price": { "type": "number", "label": "Price", "meta": { "format": "currency" } },
+        "menu_type": { "type": "enum", "label": "Menu", "meta": { "options": ["normal", "lunch", "late"] } }
+      },
+      "value": [
+        { "id": "item_a1b1c1", "name": "Classic Smash", "desc": "Single beef patty, American cheese, house sauce", "price": 6.99, "menu_type": "normal" },
+        { "id": "item_a1b1c2", "name": "Double Trouble", "desc": "Two beef patties, double cheese, bacon", "price": 9.49, "menu_type": "normal" },
+        { "id": "item_a1b1c3", "name": "Crispy Chicken", "desc": "Fried chicken breast, pickles, mayo", "price": 8.49, "menu_type": "normal" },
+        { "id": "item_a1b1c4", "name": "Veggie Delight", "desc": "Black bean patty, avocado, fresh greens", "price": 8.99, "menu_type": "normal" },
+        { "id": "item_a1b1c5", "name": "Loaded Fries", "desc": "Cheese sauce, bacon bits, jalapeños", "price": 5.49, "menu_type": "normal" },
+        { "id": "item_a1b1c6", "name": "Onion Rings", "desc": "Thick cut, beer battered", "price": 4.49, "menu_type": "normal" },
+        { "id": "item_a1b1c7", "name": "Classic Shake", "desc": "Vanilla, Chocolate, or Strawberry", "price": 4.99, "menu_type": "normal" },
+
+        { "id": "item_a2b2c1", "name": "Combo 1: The Classic", "desc": "Classic Smash + Fries + Fountain Drink", "price": 10.99, "menu_type": "lunch" },
+        { "id": "item_a2b2c2", "name": "Combo 2: Double Up", "desc": "Double Trouble + Onion Rings + Shake", "price": 15.99, "menu_type": "lunch" },
+        { "id": "item_a2b2c3", "name": "Combo 3: Chicken Run", "desc": "Crispy Chicken + Sweet Potato Fries + Drink", "price": 12.99, "menu_type": "lunch" },
+        { "id": "item_a2b2c4", "name": "Combo 4: Green Machine", "desc": "Veggie Delight + Side Salad + Water", "price": 11.99, "menu_type": "lunch" },
+        { "id": "item_a2b2c5", "name": "Express Slider Box", "desc": "2 Beef sliders, small fries", "price": 8.99, "menu_type": "lunch" },
+
+        { "id": "item_a3b3c1", "name": "Midnight Smash", "desc": "Single beef patty, American cheese", "price": 5.99, "menu_type": "late" },
+        { "id": "item_a3b3c2", "name": "Late Night Chicken", "desc": "Spicy fried chicken sandwich", "price": 7.49, "menu_type": "late" },
+        { "id": "item_a3b3c3", "name": "Basket of Fries", "desc": "Hot and crispy shoestring fries", "price": 3.99, "menu_type": "late" },
+        { "id": "item_a3b3c4", "name": "Cheese Curds", "desc": "Fried to perfection, side of ranch", "price": 5.99, "menu_type": "late" },
+        { "id": "item_a3b3c5", "name": "Midnight Snack Box", "desc": "Mini burger, small fries, drink", "price": 8.99, "menu_type": "late" }
+      ]
+    },
+    "specials": {
+      "type": "collection",
+      "label": "Specials",
+      "item_schema": {
+        "id": { "type": "text", "label": "ID" },
+        "name": { "type": "text", "label": "Name" },
+        "desc": { "type": "textarea", "label": "Description" },
+        "price": { "type": "number", "label": "Price", "meta": { "format": "currency" } },
+        "image": { "type": "file", "label": "Image", "meta": { "accepted_formats": ["jpg", "png", "webp"], "path": "assets/specials/" } },
+        "menu_type": { "type": "enum", "label": "Menu", "meta": { "options": ["normal", "lunch", "late"] } }
+      },
+      "value": [
+        { "id": "spec_a1b2c3", "name": "Tuesdays: Taco Burger", "desc": "Beef patty with taco seasoning, pepper jack, salsa", "price": 7.99, "image": "assets/specials/spec_a1b2c3_image_a1b2c3.jpg", "menu_type": "normal" },
+        { "id": "spec_d4e5f6", "name": "Bacon Lovers", "desc": "Extra bacon, bacon jam, smoked gouda", "price": 8.99, "image": "assets/specials/spec_d4e5f6_image_d4e5f6.jpg", "menu_type": "normal" },
+        { "id": "spec_g7h8i9", "name": "Lunch Boss Combo", "desc": "Any Premium Burger + Loaded Fries + Large Drink", "price": 14.99, "image": "assets/specials/spec_g7h8i9_image_g7h8i9.jpg", "menu_type": "lunch" },
+        { "id": "spec_j1k2l3", "name": "Chicken & Shake", "desc": "Crispy Chicken Sandwich + Any Classic Shake", "price": 11.99, "image": "assets/specials/spec_j1k2l3_image_j1k2l3.jpg", "menu_type": "lunch" }
+      ]
+    }
+  }
+}

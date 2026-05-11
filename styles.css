@@ -1,9 +1,42 @@
 :root {
-    --bg-dark: #1a1a1a;
     --text-light: #f4f4f4;
-    --primary: #ff5722;
-    --secondary: #ffc107;
     --late-dim: rgba(0, 0, 0, 0.75);
+}
+
+body.normal {
+    --bg-dark: var(--normal-background-color);
+    --primary: var(--normal-primary-color);
+    --secondary: var(--normal-secondary-color);
+    --footer-bg: var(--normal-footer-bg);
+    --footer-color: #fff;
+}
+
+body.lunch {
+    --bg-dark: var(--lunch-background-color);
+    --primary: var(--lunch-primary-color);
+    --secondary: var(--lunch-secondary-color);
+    --footer-bg: var(--lunch-footer-bg);
+    --footer-color: #fff;
+}
+
+body.late {
+    --bg-dark: var(--late-background-color);
+    --primary: var(--late-primary-color);
+    --secondary: var(--late-secondary-color);
+    --footer-bg: var(--late-footer-bg);
+    --footer-color: var(--late-footer-text-color);
+}
+
+#app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#app-container.loaded {
+    opacity: 1;
 }
 
 * {
@@ -18,8 +51,6 @@ body {
     font-family: 'Roboto', sans-serif;
     height: 100vh;
     overflow: hidden; /* No scroll for signage */
-    display: flex;
-    flex-direction: column;
     transition: background-color 1.5s ease;
 }
 
@@ -219,23 +250,9 @@ main {
 }
 
 /* Lunch Mode Styles (Green theme) */
-body.lunch {
-    background-color: #162417; /* Slight dark green tint */
-}
-body.lunch .logo .highlight { color: #4CAF50; }
-body.lunch .logo p { color: #8BC34A; }
-body.lunch .time-clock { color: #8BC34A; }
-body.lunch .menu-section h2 { color: #8BC34A; border-color: #4CAF50; }
-body.lunch .item-price { color: #4CAF50; }
-body.lunch .specials-board { border-color: #4CAF50; }
-body.lunch .specials-board h3 { color: #8BC34A; }
-body.lunch .specials-board .special-price { color: #4CAF50; border-color: #4CAF50; }
-body.lunch footer { background: #2E7D32; }
+/* Colors are now handled by CSS variables */
 
 /* Late Mode Styles (Dimmed theme) */
-body.late {
-    background-color: #000;
-}
 body.late .specials-board {
     display: none; /* Hide specials in late mode to show shortened menu */
 }
@@ -250,19 +267,12 @@ body.late .menu-section {
     border-radius: 20px;
     border: 2px solid #333;
 }
-body.late .logo .highlight { color: #b73e16; }
-body.late .item-price { color: #b73e16; }
-body.late .menu-section h2 { border-color: #b73e16; color: #d4a017; }
-body.late footer {
-    background: #111;
-    color: #666;
-}
 
 footer {
     padding: 1.5vw;
     text-align: center;
-    background: var(--primary);
-    color: #fff;
+    background: var(--footer-bg);
+    color: var(--footer-color);
     font-family: 'Oswald', sans-serif;
     font-size: 2vw;
     letter-spacing: 2px;

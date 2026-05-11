@@ -9,25 +9,27 @@
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Permanent+Marker&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body class="normal">
-    <div id="overlay"></div>
-    <header>
-        <div class="logo">
-            <h1>URBAN<span class="highlight">BITE</span></h1>
-            <p>EST. 2015</p>
-        </div>
-        <div class="time-clock">
-            <span id="mode-indicator" style="font-size: 1vw; vertical-align: middle; margin-right: 1vw; color: #888; font-family: 'Roboto';"></span>
-            <span id="clock">12:00 PM</span>
-        </div>
-    </header>
+    <div id="app-container">
+        <div id="overlay"></div>
+        <header>
+            <div class="logo">
+                <h1><span data-bind-text="storefront.store_name_part1">URBAN</span><span class="highlight" data-bind-text="storefront.store_name_part2">BITE</span></h1>
+                <p data-bind-text="storefront.established">EST. 2015</p>
+            </div>
+            <div class="time-clock">
+                <span id="mode-indicator" style="font-size: 1vw; vertical-align: middle; margin-right: 1vw; color: #888; font-family: 'Roboto';"></span>
+                <span id="clock">12:00 PM</span>
+            </div>
+        </header>
 
-    <main id="menu-container">
-        <!-- Content injected via JS based on mode -->
-    </main>
+        <main id="menu-container">
+            <!-- Content injected via JS based on mode -->
+        </main>
 
-    <footer>
-        <p id="footer-text">Ask about our Daily Specials!</p>
-    </footer>
+        <footer>
+            <p id="footer-text">Ask about our Daily Specials!</p>
+        </footer>
+    </div>
 
     <!-- Hidden audio element if sound is ever needed, but standard is no sound -->
     <script src="script.js"></script>
